@@ -1,1 +1,10 @@
+enqueue()
+{
+}
+dequeue()
+{
+}
 int main()
+{
+}
+
